@@ -1,4 +1,18 @@
+# 💫 Hi 👋, I'm Masuque Ali
+**A passionate Data Analyst || Python Developer || DevOps Engineer**
 
+Email Me 👉 ✉️ **masuqueali91@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+
+- 🔭 **I’m currently working on:** House price prediction 
+- 🌱 **I’m currently learning:** Machine Learning
+- 👯 **I’m looking to collaborate on:** Enter your project name and info
+- 🤔 **I’m looking for help with:** Your project here
+- 💬 **Ask me about:** Collaboration, Tech Support
+- 📫 **How to reach me:** masuqueali91@gmail.com
+- 😄 **Pronouns:** Ali
+- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+
+  
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/masuque-ali-48b3492a1)  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:masuqueali91@gmail.com) 
 
